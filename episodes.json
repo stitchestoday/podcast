@@ -488,5 +488,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-03/stitches-daily-2026-12-03.mp3",
     "audio_bytes": 3421832,
     "duration_s": 285.1
+  },
+  {
+    "guid": "stitches-daily-2026-12-04",
+    "date": "2026-12-04",
+    "release_at": "2026-12-04T05:00:00+01:00",
+    "title": "Cyst Surveillance, Pancreatic Fistula and Retained Objects",
+    "show_notes": "Cyst Surveillance, Pancreatic Fistula and Retained Objects\nSTITCHES Daily · Friday, 4 December 2026\n\nToday, we look at a lower-cost approach to cyst surveillance and what dexamethasone can, and cannot, do after laparoscopic surgery. We also cover pancreatic fistula, retained surgical objects, and imaging challenges for older trauma patients.\n\nPapers in this episode:\n1. Pragmatic application of ultrasound in the follow-up of intraductal papillary mucinous neoplasm. Should we overcome MRI-only surveillance?\n   Ferronato et al., IRCCS Azienda Ospedaliero-Universitaria di Bologna, Internal Medicine Unit — Clinics and Research in Hepatology and Gastroenterology\n   https://doi.org/10.1016/j.clinre.2026.102974\n2. Systematic review on the efficacy and safety of dexamethasone in laparoscopic abdominal surgery: a comprehensive review.\n   Kaiser et al., Aabenraa Hospital, Denmark — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04218-9\n3. Pancreaticojejunostomy and clinically relevant pancreatic fistula: a modified dunking technique and single-center experience.\n   Papai et al., Temple University Hospital, Philadelphia, PA, USA — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04231-y\n4. The burden of the forgotten: A large retrospective cohort study of retained foreign objects in modern surgery.\n   Tahmasebi et al., University of Toronto, Canada — Surgery\n   https://doi.org/10.1016/j.surg.2026.110803\n5. Identifying At-Risk Subgroups for Suboptimal Computed Tomography Imaging in Older Patients With Blunt Trauma.\n   Mahajan et al., Case Western Reserve University School of Medicine, Ohio — JAMA Surgery\n   https://doi.org/10.1001/jamasurg.2026.5691\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-04/stitches-daily-2026-12-04.mp3",
+    "audio_bytes": 3117767,
+    "duration_s": 259.8
   }
 ]
