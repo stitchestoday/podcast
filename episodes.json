@@ -468,5 +468,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-01/stitches-daily-2026-12-01.mp3",
     "audio_bytes": 3202717,
     "duration_s": 266.9
+  },
+  {
+    "guid": "stitches-daily-2026-12-02",
+    "date": "2026-12-02",
+    "release_at": "2026-12-02T05:00:00+01:00",
+    "title": "Surgeon Ultrasound, Robotic Surgery and Liver Cancer Margins",
+    "show_notes": "Surgeon Ultrasound, Robotic Surgery and Liver Cancer Margins\nSTITCHES Daily · Wednesday, 2 December 2026\n\nToday, we look at surgeon-performed ultrasound for suspected gallbladder inflammation, and new findings on robotic surgery across several procedures. We also examine how the width of a clear margin relates to survival after surgery for perihilar bile duct cancer.\n\nPapers in this episode:\n1. Diagnostic accuracy of surgeon-performed point-of-care ultrasonography using Tokyo guidelines criteria for acute cholecystitis: a prospective diagnostic accuracy study.\n   González Servín et al., Hospital General Regional Vicente Guerrero, Avenida Adolfo Ruiz Cortines s/n Acapulco De Juárez, Col — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04154-8\n2. Robotic versus laparoscopic cholecystectomy and the risk of perioperative bile duct injury: a statewide inpatient analysis.\n   Urbina et al., Mayo Clinic Florida, Jacksonville, FL, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13569-9\n3. Conversion during robotic versus laparoscopic left pancreatectomy: incidence, determinants, and outcomes in the international E-MIPS registry.\n   Bertrand et al., Beaujon Hospital, France — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13538-2\n4. Robotic versus laparoscopic simultaneous resection for rectal cancer and synchronous liver metastases: the RAPTOR study.\n   Al Khaldi et al., Cleveland Clinic Florida, Weston, FL, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13563-1\n5. Hallmarks of Oncological Radicality in Perihilar Cholangiocarcinoma: International Investigation of Margin Clearance and Resection Extent.\n   Al-Saffar et al., Rigshospitalet, Denmark — Annals of Surgery\n   https://doi.org/10.1097/SLA.0000000000007266\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-02/stitches-daily-2026-12-02.mp3",
+    "audio_bytes": 3139709,
+    "duration_s": 261.6
   }
 ]
