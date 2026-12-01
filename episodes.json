@@ -478,5 +478,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-02/stitches-daily-2026-12-02.mp3",
     "audio_bytes": 3139709,
     "duration_s": 261.6
+  },
+  {
+    "guid": "stitches-daily-2026-12-03",
+    "date": "2026-12-03",
+    "release_at": "2026-12-03T05:00:00+01:00",
+    "title": "Whipple Ulcers, Spleen Preservation and Colorectal Surgery Choices",
+    "show_notes": "Whipple Ulcers, Spleen Preservation and Colorectal Surgery Choices\nSTITCHES Daily · Thursday, 3 December 2026\n\nToday, we look at reconstruction after pancreatic surgery, spleen preservation, and decisions after local removal of high-risk colon cancer. We also cover a liver risk marker and where rural patients receive colorectal cancer surgery.\n\nPapers in this episode:\n1. Braun Anastomosis May Increase the Incidence of Postoperative Peptic Ulcer in Pancreaticoduodenectomy With a Retrospective Multi-Institutional Analysis.\n   Okabe et al., Kumamoto University, Japan — Journal of Hepato-biliary-pancreatic Sciences\n   https://doi.org/10.1002/jhbp.70232\n2. Splenic preservation during distal pancreatectomy does not impact clinically relevant pancreatic fistulaformation.\n   Wright et al., David Geffen School of Medicine at UCLA, Los Angeles, CA, USA — HPB\n   https://doi.org/10.1016/j.hpb.2026.11.001\n3. Trends, hospital variation, and survival of completion surgery for locally resected high-risk T1 colon cancer in The Netherlands.\n   Overeem et al., Isala Klinieken, Zwolle — Endoscopy\n   https://doi.org/10.1055/a-2985-7117\n4. Von willebrand factor antigen identifies liver-related risk across surgical treatment pathways in hepatocellular carcinoma.\n   Pereyra et al., Mayo Clinic Rochester, Minnesota, USA — Liver Transplantation\n   https://doi.org/10.1097/LVT.0000000000001063\n5. Hospital bypass and surgical outcomes for rural colorectal cancer patients.\n   Rentas et al., The University of Michigan Department of Surgery, United States — American Journal of Surgery\n   https://doi.org/10.1016/j.amjsurg.2026.117383\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-03/stitches-daily-2026-12-03.mp3",
+    "audio_bytes": 3421832,
+    "duration_s": 285.1
   }
 ]
