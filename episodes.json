@@ -458,5 +458,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-11-30/stitches-daily-2026-11-30.mp3",
     "audio_bytes": 3172624,
     "duration_s": 264.4
+  },
+  {
+    "guid": "stitches-daily-2026-12-01",
+    "date": "2026-12-01",
+    "release_at": "2026-12-01T05:00:00+01:00",
+    "title": "Gallbladder Port Choice, Bowel Prep and Robotic Liver Surgery",
+    "show_notes": "Gallbladder Port Choice, Bowel Prep and Robotic Liver Surgery\nSTITCHES Daily · Tuesday, 1 December 2026\n\nToday, we look at surgical choices in gallbladder extraction and acute cholecystitis, alongside bowel preparation for colorectal anastomosis. We also review robotic liver resection and a less invasive approach to esophagectomy in selected high-risk patients.\n\nPapers in this episode:\n1. Umbilical port versus epigastric port for gallbladder extraction in laparoscopic cholecystectomy. An updated systematic review and meta-analysis.\n   Ashraf et al., Dow University of Health Sciences, Pakistan — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04147-7\n2. The hemorrhagic trade-off: anastomotic bleeding in the era of enhanced recovery and combined bowel preparation.\n   Martin-Arevalo et al., University of Valencia, Spain — International Journal of Colorectal Disease\n   https://doi.org/10.1007/s00384-026-05221-8\n3. Robotic versus laparoscopic liver resection: a single-center propensity-score matched analysis of perioperative outcomes.\n   Itoh et al., Kyushu University, Japan — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13566-y\n4. Real-world outcomes of mediastinoscopic esophagectomy for esophageal cancer: a propensity score-matched analysis.\n   Sasaki et al., Kagoshima University, Japan — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13551-5\n5. Expanding the boundaries of the Tokyo Guidelines 2018 for acute cholecystitis: Clinical value of upfront laparoscopic surgery and perioperative predictors for bailout strategies with the Hiroshima Surgical Study Group of Clinical Oncology (HiSCO).\n   Fukuda et al., Hiroshima University, Japan — Surgery\n   https://doi.org/10.1016/j.surg.2026.110759\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-01/stitches-daily-2026-12-01.mp3",
+    "audio_bytes": 3202717,
+    "duration_s": 266.9
   }
 ]
