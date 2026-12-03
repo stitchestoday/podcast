@@ -508,5 +508,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-07/stitches-daily-2026-12-07.mp3",
     "audio_bytes": 3023099,
     "duration_s": 251.9
+  },
+  {
+    "guid": "stitches-daily-2026-12-09",
+    "date": "2026-12-09",
+    "release_at": "2026-12-09T05:00:00+01:00",
+    "title": "Robotic Surgery, ERAS Recovery and Appendiceal Cancer Risk",
+    "show_notes": "Robotic Surgery, ERAS Recovery and Appendiceal Cancer Risk\nSTITCHES Daily · Wednesday, 9 December 2026\n\nToday, we look at evidence on robotic surgery in pelvic cancer and emergency gallbladder surgery. We also cover recovery after colorectal surgery, appendiceal cancer risk after antibiotics, and staging in adrenal cancer.\n\nPapers in this episode:\n1. Robot-assisted versus laparoscopic surgery for pelvic malignancy: oncologic outcomes and the fragility of the survival signal. A systematic review and meta-analysis of 199 studies.\n   Choi et al., Kangwon National University Hospital, Republic of Korea — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13591-x\n2. Robotic cholecystectomy is associated with reduced conversion to open but higher mortality in emergency general surgery patients: a propensity-weighted NSQIP analysis.\n   Wang et al., Cooper University Hospital, Camden, NJ, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13572-0\n3. Impact of enhanced recovery after surgery on patient-reported quality of recovery after minimally invasive colorectal cancer surgery.\n   Park et al., Seoul National University Hospital, Republic of Korea — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13604-9\n4. Nonoperative management of appendicitis and risk of appendiceal neoplasia.\n   Rivera-Valerio et al., Howard University Hospital, Washington, DC — Surgery\n   https://doi.org/10.1016/j.surg.2026.110796\n5. Impact of lymphovascular invasion and surgical approach in adrenocortical carcinoma.\n   Griner et al., Flushing Hospital Medical Center, Queens, NY — Surgery\n   https://doi.org/10.1016/j.surg.2026.110815\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-09/stitches-daily-2026-12-09.mp3",
+    "audio_bytes": 3340330,
+    "duration_s": 278.3
   }
 ]
