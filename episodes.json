@@ -498,5 +498,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-04/stitches-daily-2026-12-04.mp3",
     "audio_bytes": 3117767,
     "duration_s": 259.8
+  },
+  {
+    "guid": "stitches-daily-2026-12-07",
+    "date": "2026-12-07",
+    "release_at": "2026-12-07T05:00:00+01:00",
+    "title": "Anastomotic Leak, Gastric Cancer Therapy and Hernia Repair",
+    "show_notes": "Anastomotic Leak, Gastric Cancer Therapy and Hernia Repair\nSTITCHES Daily · Monday, 7 December 2026\n\nToday, we look at the uncertain balance between pain relief and anastomotic leak risk, and evidence on treatment for gastric and stage four colon cancer. We also cover emergency hernia repair and early complications after robotic groin hernia surgery.\n\nPapers in this episode:\n1. NSAIDs in Colorectal Resection: Balancing Opioid-Sparing Benefits Against Anastomotic Safety. A Systematic Review and Meta-Analysis.\n   Gosavi et al., Cabrini Health, Australia — ANZ Journal of Surgery\n   https://doi.org/10.1111/ans.71083\n2. Comparative efficacy and safety of neoadjuvant and perioperative systemic therapies for resectable locally advanced gastric and gastroesophageal junction adenocarcinoma: a network meta analysis of randomized controlled trials.\n   Liu et al., West China Hospital, China — BMC Gastroenterology\n   https://doi.org/10.1186/s12876-026-05276-5\n3. Emergency Onlay Mesh Repair Does not Compromise Patient-Reported Outcomes: A Nationwide Survey- and Register-Based Study.\n   Hvidt et al., Copenhagen University Hospital-Herlev and Gentofte, Denmark — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70698\n4. Reassessing the Role of Primary Tumor Resection in Stage IV Colon Cancer: A Time-Dependent Survival Analysis Using the National Cancer Database.\n   Venkatesh et al., Orlando Health, Florida, USA — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70705\n5. Robotic totally extraperitoneal repair is associated with early testicular morbidity.\n   Premkumar et al., Creighton University School of Medicine, Phoenix, AZ — Surgery\n   https://doi.org/10.1016/j.surg.2026.110769\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-07/stitches-daily-2026-12-07.mp3",
+    "audio_bytes": 3023099,
+    "duration_s": 251.9
   }
 ]
