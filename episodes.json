@@ -548,5 +548,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-14/stitches-daily-2026-12-14.mp3",
     "audio_bytes": 2899905,
     "duration_s": 241.6
+  },
+  {
+    "guid": "stitches-daily-2026-12-15",
+    "date": "2026-12-15",
+    "release_at": "2026-12-15T05:00:00+01:00",
+    "title": "Stoma Mesh, Emergency Appendectomy and Pancreatic Cancer Staging",
+    "show_notes": "Stoma Mesh, Emergency Appendectomy and Pancreatic Cancer Staging\nSTITCHES Daily · Tuesday, 15 December 2026\n\nToday, we look at mesh to prevent hernias after stoma reversal, and how disease severity shapes appendectomy outcomes. We also cover completion gallbladder surgery, timing of restorative proctocolectomy, and a staging system for pancreatic cancer after preoperative treatment.\n\nPapers in this episode:\n1. Comparative efficacy and safety of prophylactic mesh types and anatomical planes for stoma reversal: an updated systematic review and network meta-analysis.\n   Al-Sadah et al., Alfaisal University, Saudi Arabia — Frontiers in Surgery\n   https://doi.org/10.3389/fsurg.2026.1913368\n2. Disease Severity Shapes Textbook Outcome After Emergency Appendectomy.\n   Perini et al., Careggi University Hospital, Italy — ANZ Journal of Surgery\n   https://doi.org/10.1111/ans.71105\n3. Laparoscopic vs. open completion cholecystectomy for gallbladder remnant and cystic duct stump disease: a systematic review and meta-analysis.\n   Aburayya et al., Jordan University of Science and Technology, Jordan — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13581-z\n4. How long should you wait? Impact of the stage 1-2 interval on outcomes following three-stage restorative proctocolectomy.\n   Shipovskaia et al., Rutgers Robert Wood Johsnon Medical School, New Brunswick, NJ, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13607-6\n5. Prognostic Implications of Treatment Sequence in Pathologic Staging for Pancreatic Ductal Adenocarcinoma: A National Cancer Database Validation of a Novel Staging System.\n   Lizalek et al., H. Lee Moffitt Cancer Center & Research Institute, Tampa, FL — Journal of the American College of Surgeons\n   https://doi.org/10.1097/XCS.0000000000002322\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-15/stitches-daily-2026-12-15.mp3",
+    "audio_bytes": 3023099,
+    "duration_s": 251.9
   }
 ]
