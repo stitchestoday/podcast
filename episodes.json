@@ -528,5 +528,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-09/stitches-daily-2026-12-09.mp3",
     "audio_bytes": 3340330,
     "duration_s": 278.3
+  },
+  {
+    "guid": "stitches-daily-2026-12-10",
+    "date": "2026-12-10",
+    "release_at": "2026-12-10T05:00:00+01:00",
+    "title": "Pancreatic NET Surveillance, Steroids and Fistula Risk",
+    "show_notes": "Pancreatic NET Surveillance, Steroids and Fistula Risk\nSTITCHES Daily · Thursday, 10 December 2026\n\nToday, we look at surveillance for small pancreatic neuroendocrine tumors, steroid use around abdominal surgery, and factors linked to pancreatic fistula. We also consider how injury severity shapes outcomes for older trauma patients.\n\nPapers in this episode:\n1. Evaluation of the treatment strategy for small non-functioning pancreatic neuroendocrine tumors G1: resection versus active surveillance at a retrospective single-center study.\n   Izumo et al., University of Yamanashi Hospital, Japan — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04271-4\n2. Perioperative hydrocortisone administration and morbidity after distal pancreatectomy: a propensity score-matched analysis.\n   Mibelli et al., University Hospital and Faculty of Medicine Carl Gustav Carus, Germany — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04394-8\n3. Does admitting service matter? Comparing trauma versus medicine admission in older adult trauma patients.\n   Henken-Siefken et al., Desert Regional Medical Center, United States — American Journal of Surgery\n   https://doi.org/10.1016/j.amjsurg.2026.117337\n4. Context-specific effects of perioperative glucocorticoids in major abdominal surgery: A systematic review with trial sequential analysis.\n   Xue et al., West China Hospital, China — Surgery\n   https://doi.org/10.1016/j.surg.2026.110753\n5. Predictors of clinically relevant postoperative pancreatic fistula following enucleation of sporadic pancreatic neuroendocrine tumors: A multi-institutional study.\n   Karam et al., Beaujon Hospital, France — Surgery\n   https://doi.org/10.1016/j.surg.2026.110816\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-10/stitches-daily-2026-12-10.mp3",
+    "audio_bytes": 3345345,
+    "duration_s": 278.8
   }
 ]
