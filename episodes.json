@@ -588,5 +588,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-17/stitches-daily-2026-12-17.mp3",
     "audio_bytes": 2956330,
     "duration_s": 246.3
+  },
+  {
+    "guid": "stitches-daily-2026-12-18",
+    "date": "2026-12-18",
+    "release_at": "2026-12-18T05:00:00+01:00",
+    "title": "Robotic Rectal and Caudate Surgery, Trauma Triage and Bile Duct Leaks",
+    "show_notes": "Robotic Rectal and Caudate Surgery, Trauma Triage and Bile Duct Leaks\nSTITCHES Daily · Friday, 18 December 2026\n\nToday, we look at robotic approaches in rectal and liver surgery, and how they compare with laparoscopy. We also cover trauma triage in Norway and two ways of managing bile duct stones and postoperative leaks.\n\nPapers in this episode:\n1. SSAT state-of-the-art series: comparison of immediate and short- and long-term oncologic outcomes between robotic and laparoscopic surgery for rectal cancer.\n   Awan et al., Nishtar Medical University, Pakistan — Journal of Gastrointestinal Surgery\n   https://doi.org/10.1016/j.gassur.2026.102634\n2. Performance of the Norwegian Trauma Triage Criteria: A Nationwide Cohort Study Employing a Composite Definition of Severe Injury.\n   Buljo et al., Voss Hospital, Norway — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70725\n3. Laparoendoscopic rendezvous as the sole predictor of outpatient eligibility in single-stage cholecysto-choledocholithiasis: a nonrandomized trial.\n   Lima et al., University of São Paulo (FMRP-USP), Brazil — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13590-y\n4. Bile leak patterns and ERCP outcomes following subtotal versus total cholecystectomy: a retrospective cohort study.\n   Maniak et al., Rush University Medical Center, Chicago, IL, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13567-x\n5. Robotic versus laparoscopic isolated caudate lobectomy: a propensity score-matched comparative study.\n   Meng et al., PLA General Hospital, China — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13584-w\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-18/stitches-daily-2026-12-18.mp3",
+    "audio_bytes": 3201776,
+    "duration_s": 266.8
   }
 ]
