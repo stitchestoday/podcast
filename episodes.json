@@ -608,5 +608,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-21/stitches-daily-2026-12-21.mp3",
     "audio_bytes": 3340643,
     "duration_s": 278.4
+  },
+  {
+    "guid": "stitches-daily-2026-12-22",
+    "date": "2026-12-22",
+    "release_at": "2026-12-22T05:00:00+01:00",
+    "title": "Gallstone Symptoms, Emergency Cancer Surgery and Robotic Learning Curves",
+    "show_notes": "Gallstone Symptoms, Emergency Cancer Surgery and Robotic Learning Curves\nSTITCHES Daily · Tuesday, 22 December 2026\n\nToday, we look at long-term symptoms after non-operative gallstone care, and an algorithm to reduce colonoscopy after delayed bleeding. We also cover emergency colorectal cancer surgery, robotic learning curves, and a trial of individual surgeon coaching.\n\nPapers in this episode:\n1. Long-term patient-reported outcomes following initial non-operative management of uncomplicated gallstone disease.\n   Erritzøe et al., Zealand University Hospital, Denmark — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04295-w\n2. Implementation of an Evidence-Based Algorithm for the Management of Delayed Bleeding After Colorectal Endoscopic Resection Reduces Colonoscopy Use: A Prospective Multicenter Study.\n   Rodriguez de Santiago et al., Hospital Universitario Ramon y Cajal, Madrid — Endoscopy\n   https://doi.org/10.1055/a-3025-4357\n3. Reduced long-term outcome after emergency resection for colorectal cancer.\n   Giulini et al., Charité - Universitätsmedizin Berlin, Germany — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13646-z\n4. Within-Surgeon Learning Curves in Robotic Surgery: A Multihospital Cohort Study of Operative Time, Intervals Between Operations, and Complications.\n   Abdalla et al., Massachusetts General Hospital, Boston, MA — Journal of the American College of Surgeons\n   https://doi.org/10.1097/XCS.0000000000002332\n5. Effect of an Individualized Coaching Program for Surgeons on Patient Outcomes: A Cluster-Randomized Trial.\n   Cordier et al., Health Data Department, France — Annals of Surgery\n   https://doi.org/10.1097/SLA.0000000000007276\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-22/stitches-daily-2026-12-22.mp3",
+    "audio_bytes": 3361332,
+    "duration_s": 280.1
   }
 ]
