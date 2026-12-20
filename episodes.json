@@ -598,5 +598,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-18/stitches-daily-2026-12-18.mp3",
     "audio_bytes": 3201776,
     "duration_s": 266.8
+  },
+  {
+    "guid": "stitches-daily-2026-12-21",
+    "date": "2026-12-21",
+    "release_at": "2026-12-21T05:00:00+01:00",
+    "title": "Hernia Closure, Liver Metastases and Esophageal Leak Risk",
+    "show_notes": "Hernia Closure, Liver Metastases and Esophageal Leak Risk\nSTITCHES Daily · Monday, 21 December 2026\n\nToday, we look at ways to reduce hernia recurrence, and how treatment response and tumor features can inform liver surgery. We also consider prognosis in borderline resectable liver cancer, and the risk of severe leaks after esophagectomy.\n\nPapers in this episode:\n1. Reinforced tension-line suture versus conventional abdominal closure in midline laparotomy: a meta-analysis of randomized controlled trials with trial sequential analysis.\n   Menegat et al., University of Caxias Do Sul, Brazil — Hernia\n   https://doi.org/10.1007/s10029-026-03926-x\n2. Synthetic, biologic, and biosynthetic mesh in single-stage repair of contaminated ventral hernias: a systematic review, meta-analysis, and network meta-analysis.\n   Hussein et al., Homerton University Hospital, E SR, UK — Hernia\n   https://doi.org/10.1007/s10029-026-03915-0\n3. Predictors of R0 resection and overall survival after oxaliplatin-based chemotherapy for synchronous potentially resectable colorectal liver-only metastases: a real-world retrospective study.\n   Zhou et al., The First Affiliated Hospital, China — BMC Gastroenterology\n   https://doi.org/10.1186/s12876-026-05346-8\n4. Beyond borderline resectability: Refining surgical selection for borderline resectable hepatocellular carcinoma.\n   Saito et al., Tokushima University, Japan — European Journal of Surgical Oncology\n   https://doi.org/10.1016/j.ejso.2026.113276\n5. Does Prior Neck Radiotherapy Increase the Risk of Cervical Anastomotic Leakage in McKeown Esophagectomy?\n   Asai et al., Cancer Institute Hospital of Japanese Foundation for Cancer Research, Japan — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70714\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-21/stitches-daily-2026-12-21.mp3",
+    "audio_bytes": 3340643,
+    "duration_s": 278.4
   }
 ]
