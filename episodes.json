@@ -638,5 +638,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-24/stitches-daily-2026-12-24.mp3",
     "audio_bytes": 3495184,
     "duration_s": 291.2
+  },
+  {
+    "guid": "stitches-daily-2026-12-25",
+    "date": "2026-12-25",
+    "release_at": "2026-12-25T05:00:00+01:00",
+    "title": "Appendix Closure, Gastric Resection and Gallbladder Drainage",
+    "show_notes": "Appendix Closure, Gastric Resection and Gallbladder Drainage\nSTITCHES Daily · Friday, 25 December 2026\n\nToday, we look at evidence on appendiceal stump closure and robotic anastomosis in right colectomy. We also cover gastric resection, gallbladder drainage, and changing bowel preparation practice.\n\nPapers in this episode:\n1. Comparative effectiveness of stump closure methods during laparoscopic appendectomy: a systematic review and network meta-analysis of randomized controlled trials with CINeMA assessment.\n   Cunningham et al., Universidad Anahuac, Mexico — BMC Surgery\n   https://doi.org/10.1186/s12893-026-04149-8\n2. Robotic Intracorporeal Anastomosis Versus Laparoscopic Extracorporeal Anastomosis in Right Colectomy: A Systematic Review and Meta-Analysis.\n   Frizzo et al., Heliopolis Hospital, Brazil — The International Journal of Medical Robotics + Computer Assisted Surgery\n   https://doi.org/10.1002/rcs.70273\n3. Comparison of safety and long-term nutritional outcomes between proximal gastrectomy and total gastrectomy: a systematic review and meta-analysis of randomized controlled trials.\n   Li et al., Peking University Cancer Hospital and Institute, China — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04261-6\n4. The ENDEAVOR (Endeavor health non-surgical direction for effective treatment of acute cholecystitis via non-operative routes) protocol for the non-operative management of acute cholecystitis.\n   Villa et al., Endeavor Health, Evanston, IL, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13598-4\n5. Adoption of Combined Bowel Preparation in Elective Colorectal Surgery: A Decade of Evidence, Guidelines, and Practice Change.\n   Vargas et al., Hospital of the University of Pennsylvania, Philadelphia, PA — Journal of the American College of Surgeons\n   https://doi.org/10.1097/XCS.0000000000002334\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-25/stitches-daily-2026-12-25.mp3",
+    "audio_bytes": 3216823,
+    "duration_s": 268.0
   }
 ]
