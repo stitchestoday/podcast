@@ -648,5 +648,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-25/stitches-daily-2026-12-25.mp3",
     "audio_bytes": 3216823,
     "duration_s": 268.0
+  },
+  {
+    "guid": "stitches-daily-2026-12-28",
+    "date": "2026-12-28",
+    "release_at": "2026-12-28T05:00:00+01:00",
+    "title": "Hernia Fixation and Mesh, Pancreatic Fistula, and ERAS Milestones",
+    "show_notes": "Hernia Fixation and Mesh, Pancreatic Fistula, and ERAS Milestones\nSTITCHES Daily · Monday, 28 December 2026\n\nToday, three hernia studies compare fixation methods and mesh choices, followed by a pancreatic surgery bundle associated with fewer fistulas. We also look at how timely removal of fluids and urinary drainage relates to recovery after surgery.\n\nPapers in this episode:\n1. Non-penetrating versus penetrating fixation in inguinal hernia repair: postoperative pain and clinical outcomes.\n   Zheng et al., Wuhan Third Hospital, Tongren Hospital Affiliated to Wuhan University, No — Hernia\n   https://doi.org/10.1007/s10029-026-03932-z\n2. e-TEP vs. IPOM + for ventral hernias: systematic review and meta-analysis of randomized controlled trials.\n   Al-Daradka et al., Al-Balqa' Applied University, Jordan — Hernia\n   https://doi.org/10.1007/s10029-026-03924-z\n3. Impact of polypropylene versus polyester mesh type on quality of life after ventral hernia repair - an ACHQC database study.\n   Mahajan et al., Montefiore Medical Center, New York, USA — Hernia\n   https://doi.org/10.1007/s10029-026-03906-1\n4. A modified perioperative strategy including ultrasonic pancreatic transection and early drain removal after pancreatoduodenectomy: a retrospective before-and-after study.\n   Tanaka et al., Shimane University Faculty of Medicine, Japan — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04178-0\n5. Identification of Enhanced Recovery After Surgery elements to improve postoperative outcomes: Multicenter retrospective cohort study.\n   Fu et al., University of Calgary, Canada — Surgery\n   https://doi.org/10.1016/j.surg.2026.110848\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-28/stitches-daily-2026-12-28.mp3",
+    "audio_bytes": 3135321,
+    "duration_s": 261.2
   }
 ]
