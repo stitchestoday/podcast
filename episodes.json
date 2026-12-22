@@ -618,5 +618,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-22/stitches-daily-2026-12-22.mp3",
     "audio_bytes": 3361332,
     "duration_s": 280.1
+  },
+  {
+    "guid": "stitches-daily-2026-12-23",
+    "date": "2026-12-23",
+    "release_at": "2026-12-23T05:00:00+01:00",
+    "title": "Pancreatic Stents, Emergency Surgery Clots and Hernia Repair Volume",
+    "show_notes": "Pancreatic Stents, Emergency Surgery Clots and Hernia Repair Volume\nSTITCHES Daily · Wednesday, 23 December 2026\n\nToday, we look at pancreatic stents after robotic Whipple surgery, neck dissection for thyroid cancer, and clot risk after emergency surgery. We also compare two bariatric operations and examine what predicts recurrence after paraesophageal hernia repair.\n\nPapers in this episode:\n1. Externalized pancreatic stent in robotic pancreatoduodenectomy: beating the odds of postoperative pancreatic fistula in high-risk patients.\n   Ahmad et al., University of Kansas School of Medicine-Wichita, KS, USA — HPB\n   https://doi.org/10.1016/j.hpb.2026.11.006\n2. Does prophylactic central neck dissection improve outcomes in cN0 papillary thyroid carcinoma? A retrospective cohort study.\n   Shadmanov et al., Istanbul University, Turkey — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04223-y\n3. Postdischarge Venous Thromboembolism Increases After Age 45 y in Emergency General Surgery Patients.\n   Reyes et al., University of Miami, Florida — The Journal of Surgical Research\n   https://doi.org/10.1016/j.jss.2026.10.070\n4. Long Biliopancreatic Limb RYGB or SADI-S? - A Matched Cohort Study.\n   Vaz et al., Institute of Biomedical Sciences Abel Salazar (ICBAS), Portugal — Obesity Surgery\n   https://doi.org/10.1007/s11695-026-09018-0\n5. Operative trends and predictors of recurrence and reoperation in paraesophageal hernia repair: a single-institutional cohort study.\n   Lal et al., University Hospitals Cleveland Medical Center, Cleveland, OH, USA — Surgical Endoscopy\n   https://doi.org/10.1007/s00464-026-13578-8\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-23/stitches-daily-2026-12-23.mp3",
+    "audio_bytes": 3247543,
+    "duration_s": 270.6
   }
 ]
