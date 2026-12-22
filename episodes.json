@@ -628,5 +628,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-23/stitches-daily-2026-12-23.mp3",
     "audio_bytes": 3247543,
     "duration_s": 270.6
+  },
+  {
+    "guid": "stitches-daily-2026-12-24",
+    "date": "2026-12-24",
+    "release_at": "2026-12-24T05:00:00+01:00",
+    "title": "Pain Control, Robotic Pancreatic Surgery and Cancer Centralization",
+    "show_notes": "Pain Control, Robotic Pancreatic Surgery and Cancer Centralization\nSTITCHES Daily · Thursday, 24 December 2026\n\nToday, we look at pain control after open abdominal surgery and treatment options for hemorrhoidal bleeding. We also cover robotic pancreatic surgery, blast injury guidance, and the effects of centralizing digestive cancer surgery.\n\nPapers in this episode:\n1. Peri- and postoperative pain management strategies following laparotomy: systematic review with meta-analysis of randomized clinical trials.\n   Safak et al., Klinikum rechts der Isar, Germany — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04431-6\n2. Long-term outcomes and treatment cost estimates of flavonoids and polidocanol foam sclerotherapy for hemorrhoidal disease: a retrospective cohort study.\n   La Torre et al., Ospedale Cristo Re, Italy — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04253-6\n3. Robotic pancreatoduodenectomy attenuates perianastomotic exudative changes and reduces pancreatic fistula in patients with low-grade malignancies: a retrospective cohort study.\n   Matsumoto et al., Dokkyo Medical University, Japan — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04225-w\n4. Explosive Weapons Trauma Care Collective Blast Injury Clinical Practice Guideline: Extremity Crush and Compartment Syndrome.\n   Omasreiter et al., Paracelsus Medical University, Austria — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70678\n5. Impact of Volume Thresholds on Travel Time in Digestive Cancer Surgery Patients: A French Nationwide Cohort.\n   Jaquet et al., University Paris-Cité- PariSanté Campus, France — Annals of Surgical Oncology\n   https://doi.org/10.1245/s10434-026-21057-6\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-24/stitches-daily-2026-12-24.mp3",
+    "audio_bytes": 3495184,
+    "duration_s": 291.2
   }
 ]
