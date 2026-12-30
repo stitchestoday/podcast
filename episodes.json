@@ -658,5 +658,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-28/stitches-daily-2026-12-28.mp3",
     "audio_bytes": 3135321,
     "duration_s": 261.2
+  },
+  {
+    "guid": "stitches-daily-2026-12-29",
+    "date": "2026-12-29",
+    "release_at": "2026-12-29T05:00:00+01:00",
+    "title": "Emergency Surgery Discharge, Whipple Recovery and Gastric Cancer HIPEC",
+    "show_notes": "Emergency Surgery Discharge, Whipple Recovery and Gastric Cancer HIPEC\nSTITCHES Daily · Tuesday, 29 December 2026\n\nToday, we look at recovery after emergency abdominal surgery and laparoscopic Whipple surgery. We also cover postoperative HIPEC for gastric cancer, lymph node dissection in ampullary cancer, and reflux testing before antireflux surgery.\n\nPapers in this episode:\n1. Reduced Readmission in Post-Discharge Recovery Program After Emergency Abdominal Surgery.\n   Thorup et al., Copenhagen University Hospital North Zealand, Denmark — ANZ Journal of Surgery\n   https://doi.org/10.1111/ans.71128\n2. Perioperative nasogastric decompression strategies in laparoscopic pancreaticoduodenectomy: a propensity score-matched retrospective cohort study.\n   Zhuo et al., Tongji Hospital, China — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04293-y\n3. Postoperative HIPEC Plus Adjuvant Chemotherapy for Peritoneal Recurrence Control in Resected Early-Onset Locally Advanced Gastric Cancer.\n   Zi et al., Northern Jiangsu People's Hospital, China — Journal of Gastrointestinal Surgery\n   https://doi.org/10.1016/j.gassur.2026.102714\n4. Optimal extent of regional lymphadenectomy for ampullary adenocarcinoma: A station-specific analysis.\n   Abe et al., Niigata University Graduate School of Medicine, Japan — Surgery\n   https://doi.org/10.1016/j.surg.2026.110849\n5. Outcomes of Antireflux Surgery in Patients with 1 vs 2 Abnormal Days on 48-Hour pH Monitoring.\n   Sadda et al., Western Pennsylvania Hospital, Pittsburgh, PA — Journal of the American College of Surgeons\n   https://doi.org/10.1097/XCS.0000000000002340\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-29/stitches-daily-2026-12-29.mp3",
+    "audio_bytes": 3408353,
+    "duration_s": 284.0
   }
 ]
