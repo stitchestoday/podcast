@@ -708,5 +708,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2027-01-04/stitches-daily-2027-01-04.mp3",
     "audio_bytes": 3145352,
     "duration_s": 262.1
+  },
+  {
+    "guid": "stitches-daily-2027-01-05",
+    "date": "2027-01-05",
+    "release_at": "2027-01-05T05:00:00+01:00",
+    "title": "Bile Duct Stones, Arterial Bleeding and Pancreatic Fistula Prevention",
+    "show_notes": "Bile Duct Stones, Arterial Bleeding and Pancreatic Fistula Prevention\nSTITCHES Daily · Tuesday, 5 January 2027\n\nToday, we compare two approaches to bile duct stones, and examine the risks of arterial bleeding after pancreatic surgery. We also cover the impact of leaks on surgeons, changing observation of pancreatic cysts, and a new way to close the pancreatic stump.\n\nPapers in this episode:\n1. Perioperative outcomes of endoscopic retrograde cholangiopancreatography vs. laparoscopic common bile duct exploration for common bile duct stones after cholecystectomy.\n   Zhu et al., Xuancheng People's Hospital, China — Frontiers in Surgery\n   https://doi.org/10.3389/fsurg.2026.2031681\n2. Clinical Course and Outcomes After Hepatic Arterial Postpancreatectomy Hemorrhage Following Pancreaticoduodenectomy.\n   Taniwaki et al., Fujita Health University, Japan — Journal of Hepato-biliary-pancreatic Sciences\n   https://doi.org/10.1002/jhbp.70249\n3. Psychological and Behavioral Impact of Anastomotic Leak on Colorectal Surgeons: A Systematic Review.\n   Mulhall et al., The University of Western Australia, Australia — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70737\n4. Three Decades of Pancreatic Cystic Lesions: Diagnostic and Management Trends in a Prospective Single-Center Cohort of Over 5,000 Patients.\n   Oyama et al., The University of Tokyo, Japan — The American Journal of Gastroenterology\n   https://doi.org/10.14309/ajg.0000000000004291\n5. Radiofrequency Transection Versus Stapler Closure in Left Pancreatectomy: A Multicenter Randomized Clinical Trial (TRANSPAIRE).\n   Sánchez-Velázquez et al., Hospital del Mar, Barcelona — Annals of Surgery\n   https://doi.org/10.1097/SLA.0000000000007282\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2027-01-05/stitches-daily-2027-01-05.mp3",
+    "audio_bytes": 3468225,
+    "duration_s": 289.0
   }
 ]
