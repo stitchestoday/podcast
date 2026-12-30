@@ -688,5 +688,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-31/stitches-daily-2026-12-31.mp3",
     "audio_bytes": 3189865,
     "duration_s": 265.8
+  },
+  {
+    "guid": "stitches-daily-2027-01-01",
+    "date": "2027-01-01",
+    "release_at": "2027-01-01T05:00:00+01:00",
+    "title": "Peritoneal Cancer Detection, Robotic HIPEC and Surgical Trial Quality",
+    "show_notes": "Peritoneal Cancer Detection, Robotic HIPEC and Surgical Trial Quality\nSTITCHES Daily · Friday, 1 January 2027\n\nToday, we look at molecular testing for hidden peritoneal cancer, robotic cytoreduction, and a new guideline for blast wounds. We also consider survival after cytoreductive surgery and the quality of surgical trials.\n\nPapers in this episode:\n1. Application of the one-step nucleic acid amplification assay to detect CK-19 positive epithelial cells in the peritoneal washing of gastric and colon cancer patients.\n   Auricchio et al., University of Campania 'Luigi Vanvitelli' - School of Medicine, Italy — Frontiers in Surgery\n   https://doi.org/10.3389/fsurg.2026.1945288\n2. Robotic minimally invasive peritonectomy, cytoreductive surgery and HIPEC for peritoneal surface malignancy: Retrospective analysis assessing feasibility, technique and short-term outcomes from a tertiary cancer center.\n   Somashekhar et al., Aster Whitefield Hospital, India — European Journal of Surgical Oncology\n   https://doi.org/10.1016/j.ejso.2026.113295\n3. EXTRACCT Blast Injury Clinical Practice Guideline: Blast Wound Management.\n   Türkoğlu et al., Gülhane Training and Research Hospital, Türkiye — World Journal of Surgery\n   https://doi.org/10.1002/wjs.70721\n4. Evaluating the prognostic significance of KRAS mutation and completeness of cytoreduction in CRS/HIPEC for colorectal and appendiceal cancers.\n   Vakkur et al., Medical College of Georgia, United States — American Journal of Surgery\n   https://doi.org/10.1016/j.amjsurg.2026.117430\n5. Assessing the Ability of Randomized Controlled Trials to Inform Clinical Practice in Surgery.\n   Rodrigues Ribeiro et al., University of Zurich, Switzerland — Annals of Surgery Open\n   https://doi.org/10.1097/AS9.0000000000000721\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2027-01-01/stitches-daily-2027-01-01.mp3",
+    "audio_bytes": 3139709,
+    "duration_s": 261.6
   }
 ]
