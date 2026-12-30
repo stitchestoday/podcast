@@ -678,5 +678,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-30/stitches-daily-2026-12-30.mp3",
     "audio_bytes": 3268859,
     "duration_s": 272.4
+  },
+  {
+    "guid": "stitches-daily-2026-12-31",
+    "date": "2026-12-31",
+    "release_at": "2026-12-31T05:00:00+01:00",
+    "title": "Hartmann Reversal, RefluxStop and Opioid Use After Surgery",
+    "show_notes": "Hartmann Reversal, RefluxStop and Opioid Use After Surgery\nSTITCHES Daily · Thursday, 31 December 2026\n\nToday, we look at surgical approach and timing in Hartmann reversal, and the evidence for a newer anti-reflux procedure. We also cover appendicitis risk, opioid use after major surgery, and a short-stay pathway for rectal cancer surgery.\n\nPapers in this episode:\n1. Influence of timing and surgical approach on outcomes after Hartmann's reversal: A ten-year multicentre cohort study.\n   Hamid et al., Walsall Manor Hospital, WS PS, UK — The Surgeon\n   https://doi.org/10.1016/j.surge.2026.12.007\n2. RefluxStop™ for Gastroesophageal Reflux Disease: A Systematic Review of Clinical Outcomes, Patient Selection, Safety, and Health-Economic Evidence.\n   Mylonakis et al., Laikon General Hospital, Greece — Surgical Innovation\n   https://doi.org/10.1177/15533506261520828\n3. Preoperative White Blood Cell Count as a Predictor of Complicated Acute Appendicitis.\n   Sedaghat et al., Abadan University of Medical Sciences, Iran — The Journal of Surgical Research\n   https://doi.org/10.1016/j.jss.2026.11.019\n4. Prevalence and factors associated with persistent post-operative opioid use after major surgery in England: a retrospective cohort study.\n   Bansal et al., University of Manchester, Manchester, UK — BMC Medicine\n   https://doi.org/10.1186/s12916-026-05506-3\n5. Rethinking rectal cancer surgery: proof-of-concept study of a value-based, low-carbon care pathway-the SMART programme.\n   Denost et al., Tivoli Clinic, France — The British Journal of Surgery\n   https://doi.org/10.1093/bjs/znag158\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-31/stitches-daily-2026-12-31.mp3",
+    "audio_bytes": 3189865,
+    "duration_s": 265.8
   }
 ]
