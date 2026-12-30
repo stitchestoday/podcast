@@ -668,5 +668,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2026-12-29/stitches-daily-2026-12-29.mp3",
     "audio_bytes": 3408353,
     "duration_s": 284.0
+  },
+  {
+    "guid": "stitches-daily-2026-12-30",
+    "date": "2026-12-30",
+    "release_at": "2026-12-30T05:00:00+01:00",
+    "title": "Thyroid Bleeding, Emergency Colectomy and Liver Resection Margins",
+    "show_notes": "Thyroid Bleeding, Emergency Colectomy and Liver Resection Margins\nSTITCHES Daily · Wednesday, 30 December 2026\n\nToday, we look at a suction device for suspected bleeding after thyroid surgery, and contamination as a marker of leaks after emergency colectomy. We also review emergency abdominal closure practices, navigation in liver resection, and hiatal hernia repair during sleeve gastrectomy.\n\nPapers in this episode:\n1. Evaluation of a continuous high negative pressure suction device in treating postoperative thyroid bleeding: a retrospective cohort study.\n   Zhu et al., the Fifth Hospital Affiliated to Wenzhou Medical University, China — BMC Surgery\n   https://doi.org/10.1186/s12893-026-04037-1\n2. Emergency right colectomy for colon cancer: anastomosis versus diversion and factors associated with anastomotic leakage.\n   Ben Ismail et al., Traumatology and Great Burns Center, Tunisia — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04219-8\n3. Emergency abdominal surgery: variation in closure practice and early postoperative outcomes in the prospective multicentre PROPHECY study.\n   Molasy et al., St Alexander Hospital, Poland — Langenbeck's Archives of Surgery\n   https://doi.org/10.1007/s00423-026-04313-x\n4. Navigation-assisted versus conventional resection of primary and secondary liver cancer: A systematic review and meta-analysis.\n   Ahmad Pour et al., Semmelweis University, Hungary — European Journal of Surgical Oncology\n   https://doi.org/10.1016/j.ejso.2026.113307\n5. Is Hiatal Hernia Repair During Laparoscopic Sleeve Gastrectomy Superior to Sleeve Gastrectomy Alone? A Systematic Review and Meta-Analysis of Randomized controlled Trials with Short Term Results.\n   Mohamed et al., York Teaching Hospital, United Kingdom — Journal of Gastrointestinal Surgery\n   https://doi.org/10.1016/j.gassur.2026.102702\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2026-12-30/stitches-daily-2026-12-30.mp3",
+    "audio_bytes": 3268859,
+    "duration_s": 272.4
   }
 ]
