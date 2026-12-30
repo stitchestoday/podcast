@@ -698,5 +698,15 @@
     "audio_url": "https://archive.org/download/stitches-daily-2027-01-01/stitches-daily-2027-01-01.mp3",
     "audio_bytes": 3139709,
     "duration_s": 261.6
+  },
+  {
+    "guid": "stitches-daily-2027-01-04",
+    "date": "2027-01-04",
+    "release_at": "2027-01-04T05:00:00+01:00",
+    "title": "Liver Metastases, Overnight Cholecystectomy and Esophageal Cancer",
+    "show_notes": "Liver Metastases, Overnight Cholecystectomy and Esophageal Cancer\nSTITCHES Daily · Monday, 4 January 2027\n\nToday, we look at lidocaine and recovery after colorectal cancer surgery, alongside two approaches to inguinal hernia repair. We also cover liver metastases, the timing of urgent gallbladder surgery, and treatment options for early circumferential esophageal cancer.\n\nPapers in this episode:\n1. Effect of intravenous lidocaine on postoperative fatigue in patients undergoing radical colorectal cancer surgery: a randomized controlled trial.\n   Wang et al., Shanxi Medical University, China — Frontiers in Medicine\n   https://doi.org/10.3389/fmed.2026.1970545\n2. Efficacy and safety of single-incision versus conventional multi-port laparoscopic totally extraperitoneal repair for inguinal hernia: an updated systematic review and meta-analysis.\n   Zhang et al., The First Hospital of Shaoxing University, China — Hernia\n   https://doi.org/10.1007/s10029-026-03942-x\n3. Outcomes after resection of oslo score 0-2 colorectal liver metastases: Ten or more metastases identify a high-risk subgroup - a single-center retrospective cohort study.\n   Podrascanin et al., Mayo Clinic, Rochester, MN, USA — Liver Transplantation\n   https://doi.org/10.1097/LVT.0000000000001081\n4. Daytime versus nighttime urgent laparoscopic cholecystectomy for acute cholecystitis: A retrospective non-inferiority cohort study using the comprehensive complication index.\n   Gonçalves et al., Hospital de Clínicas de Porto Alegre, Brazil — American Journal of Surgery\n   https://doi.org/10.1016/j.amjsurg.2026.117455\n5. Short-term Clinical Outcomes of ESD, Chemoradiotherapy, and Esophagectomy for Circumferential Superficial Esophageal Squamous Cell Carcinoma: A Multicenter Prospective Study.\n   Kadota et al., National Cancer Center Hospital East, Japan — Gastrointestinal Endoscopy\n   https://doi.org/10.1016/j.gie.2026.12.036\n\nThese summaries do not replace reading the full papers.\nSubscribe to the STITCHES newsletter: https://stitches.today\n\nMusic: Jazz Piano Restaurant Music by Alex Morgan from Pixabay\nEpisode script generated from the STITCHES Daily selection and read by an AI voice.\n",
+    "audio_url": "https://archive.org/download/stitches-daily-2027-01-04/stitches-daily-2027-01-04.mp3",
+    "audio_bytes": 3145352,
+    "duration_s": 262.1
   }
 ]
